@@ -3,3 +3,5 @@ untuk belajar github harus mengetahui:
 2. Commit
 3. Branch
 4. Marge
+5. Clone
+6. Config
